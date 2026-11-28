@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://softwareplusai.com/sitemap.xml
+Sitemap: https://softwareplusai.github.io/sitemap.xml
